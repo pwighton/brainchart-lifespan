@@ -50,7 +50,7 @@ case "$1" in
             --no-browser \
             --allow-root \
             --NotebookApp.token="${JUPYTER_TOKEN:-}" \
-            --NotebookApp.notebook_dir=/data \
+            --NotebookApp.notebook_dir=/project \
             "$@"
         ;;
     Rscript)
